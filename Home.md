@@ -4,7 +4,7 @@ Core functionality of forecasting package to be developed:
 1) Automated pulling of public fish counts (response variables) and covariates from the internet 
 2) Pre-processing and formatting of data pulled from the web and those input by user.   
    a. Template for user-input response and covariate data (e.g. https://psc1.shinyapps.io/ForecastR/ )?  
-3) Fitting models of fish abundance and making one-year-ahead forecasts  
+3) Fitting models and making one-year-ahead forecasts  
    a. Several different functional forms of models.  
 4) Model evaluation  
    a. Retrospective evaluation of performance in one-year-ahead forecasts.  
